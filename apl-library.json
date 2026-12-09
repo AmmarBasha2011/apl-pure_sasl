@@ -1,20 +1,20 @@
 {
-  "name": "pure_sasl",
-  "package": "pure-sasl",
-  "version": "1.0.0",
-  "title": "مكتبة pure_sasl — مكتبة puresasl للغة APL للغة APL",
-  "description": "مكتبة puresasl للغة APL. كلمات عربية للغة APL تلف حزمة puresasl.",
-  "entry": "pure_sasl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pure-sasl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pure_sasl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pure_sasl"
+ "name": "pure_sasl",
+ "package": "pure-sasl",
+ "version": "1.0.0",
+ "title": "مكتبة pure_sasl للغة APL",
+ "description": "مكتبة puresasl للغة APL. كلمات عربية للغة APL تلف حزمة puresasl.",
+ "entry": "pure_sasl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pure-sasl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pure_sasl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pure_sasl"
 }
